@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="fr">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Portfolio de Georges Pecquet">
+    <meta name="theme-color" content="#ffffff">
+    <title>Georges Pecquet — Portfolio</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Asap:ital,wght@0,400;0,500;1,400;1,500&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="portfolio.css">
+    <script src="portfolio-content.js" defer></script>
+    <script src="portfolio-media.js" defer></script>
+    <script src="portfolio-app.js" defer></script>
+  </head>
+  <body>
+    <aside class="sidebar">
+      <a class="wordmark" href="#home" data-artist-name>GEORGES PECQUET</a>
+      <nav class="site-navigation" aria-label="Navigation principale">
+        <ul class="navigation-list" data-navigation></ul>
+      </nav>
+    </aside>
+
+    <main>
+      <h1 class="sr-only">Georges Pecquet — Portfolio</h1>
+      <section class="page-view home-page" id="home" data-page aria-label="Accueil">
+        <figure class="featured-work" data-featured-work></figure>
+      </section>
+      <div data-pages></div>
+    </main>
+  </body>
+</html>
