@@ -29,7 +29,8 @@ window.PORTFOLIO_DATA = {
     },
     {
       "id": "biographie",
-      "label": "Biographie"
+      "label": "À propos",
+      "hidden": true
     },
     {
       "id": "contact",
@@ -390,7 +391,7 @@ window.PORTFOLIO_DATA = {
       ]
     }
   ],
-  "biography": "Georges Pecquet est un artiste pluridisciplinaire, travaillant les médiums de la vidéo, de la photographie et de la peinture. Il crée des images silencieuses, témoignant, comme après les faits, d’une humanité aussi  sensible que violente. La trace, l’archive altérée, le grain du bois et de la caméra deviennent les éléments d’une narration fracturée, d’un monde en révolution.",
+  "biography": "",
   "contact": {
     "email": "georgespecquet@gmail.com",
     "phone": "+33 6 99 50 23 49",

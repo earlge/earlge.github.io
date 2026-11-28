@@ -573,6 +573,7 @@ main {
 
   .gallery-page {
     min-height: calc(100vh - 90px);
+    padding-top: clamp(68px, 10vh, 100px);
   }
 
   .project-index-page {

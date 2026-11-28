@@ -59,7 +59,7 @@
   });
 
   const navigation = document.querySelector("[data-navigation]");
-  data.navigation.forEach((item) => {
+  data.navigation.filter((item) => item.hidden !== true).forEach((item) => {
     const listItem = element("li");
     const link = element("a", "", item.label);
     link.href = `#${item.id}`;
@@ -289,8 +289,8 @@
   const biography = element("section", "page-view text-page");
   biography.id = "biographie";
   biography.dataset.page = "";
-  biography.setAttribute("aria-label", "Biographie");
-  appendText(biography, "h2", "page-title", "Biographie");
+  biography.setAttribute("aria-label", "À propos");
+  appendText(biography, "h2", "page-title", "À propos");
   appendText(biography, "p", "biography-copy", data.biography);
   pagesRoot.appendChild(biography);
 
