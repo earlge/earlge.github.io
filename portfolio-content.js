@@ -2,9 +2,9 @@
 window.PORTFOLIO_DATA = {
   "artist": "Georges Pecquet",
   "featuredWork": {
-    "title": "Paris - Orléans",
-    "detail": "",
-    "image": "images/photographs/paris orléans/_DSF3176-positive%20copy.jpg"
+    "title": "Correspondance",
+    "detail": "Galerie Cornetto, Namur, Belgique, 2026",
+    "image": "images/exhibitions/correspondance/_DSC9991-3.jpg"
   },
   "navigation": [
     {
@@ -66,6 +66,36 @@ window.PORTFOLIO_DATA = {
           "redDot": true,
           "detail": "huile sur bois, 24,9 x 30 cm",
           "image": "images/paintings/_DSC7806%20copie.jpg"
+        },
+        {
+          "title": "dans l'urgence absolue I",
+          "detail": "huile sur bois, 30 x 19,5 cm",
+          "image": "images/paintings/DSCF0026%20copie.jpg"
+        },
+        {
+          "title": "dans l'urgence absolue II",
+          "detail": "huile sur bois, 31 x 25 cm",
+          "image": "images/paintings/DSCF0028%20copie.jpg"
+        },
+        {
+          "title": "paysage I",
+          "detail": "huile sur bois, 30 x 25 cm",
+          "image": "images/paintings/DSCF0032%20copie.jpg"
+        },
+        {
+          "title": "San Cesariu",
+          "detail": "huile sur bois, carton, 27 x 12 cm",
+          "image": "images/paintings/_DSF0809%20copy.jpg"
+        },
+        {
+          "title": "une vie violente",
+          "detail": "huile sur bois, 27 x 12 cm",
+          "image": "images/paintings/_DSF0812%20copy.jpg"
+        },
+        {
+          "title": "Providence",
+          "detail": "huile sur bois, 22 x 22 cm",
+          "image": "images/paintings/_DSF0814%20copy.jpg"
         }
       ]
     },
@@ -76,8 +106,142 @@ window.PORTFOLIO_DATA = {
         {
           "id": "paris-orleans",
           "title": "Paris Orléans",
-          "thumbnail": "images/photographs/paris orléans/_DSF3176-positive%20copy.jpg",
-          "items": []
+          "thumbnail": "images/photographs/paris-orleans/_DSF3176-positive%20copy.jpg",
+          "items": [
+            {
+              "title": "",
+              "image": "images/photographs/paris-orleans/_DSF3153-positive%20copy.jpg"
+            },
+            {
+              "image": "images/photographs/paris-orleans/_DSF3155-positive%20copy.jpg"
+            },
+            {
+              "image": "images/photographs/paris-orleans/_DSF3157-positive%20copy.jpg"
+            },
+            {
+              "image": "images/photographs/paris-orleans/_DSF3158-positive%20copy.jpg"
+            },
+            {
+              "image": "images/photographs/paris-orleans/_DSF3160-positive%20copy.jpg"
+            },
+            {
+              "image": "images/photographs/paris-orleans/_DSF3161-positive%20copy.jpg"
+            },
+            {
+              "image": "images/photographs/paris-orleans/_DSF3162-positive%20copy.jpg"
+            },
+            {
+              "image": "images/photographs/paris-orleans/_DSF3163-positive%20copy.jpg"
+            },
+            {
+              "image": "images/photographs/paris-orleans/_DSF3164-positive%20copy.jpg"
+            },
+            {
+              "image": "images/photographs/paris-orleans/_DSF3165-positive%20copy.jpg"
+            },
+            {
+              "image": "images/photographs/paris-orleans/_DSF3166-positive%20copy.jpg"
+            },
+            {
+              "image": "images/photographs/paris-orleans/_DSF3167-positive%20copy.jpg"
+            },
+            {
+              "image": "images/photographs/paris-orleans/_DSF3168-positive%20copy.jpg"
+            },
+            {
+              "image": "images/photographs/paris-orleans/_DSF3171-positive%20copy.jpg"
+            },
+            {
+              "image": "images/photographs/paris-orleans/_DSF3172-positive%20copy.jpg"
+            },
+            {
+              "image": "images/photographs/paris-orleans/_DSF3173-positive%20copy.jpg"
+            },
+            {
+              "image": "images/photographs/paris-orleans/_DSF3174-positive%20copy.jpg"
+            },
+            {
+              "image": "images/photographs/paris-orleans/_DSF3175-positive%20copy.jpg"
+            },
+            {
+              "image": "images/photographs/paris-orleans/_DSF3176-positive%20copy.jpg"
+            },
+            {
+              "image": "images/photographs/paris-orleans/_DSF3177-positive%20copy.jpg"
+            },
+            {
+              "image": "images/photographs/paris-orleans/_DSF3178-positive%20copy.jpg"
+            },
+            {
+              "image": "images/photographs/paris-orleans/_DSF3184-positive%20copy.jpg"
+            },
+            {
+              "image": "images/photographs/paris-orleans/_DSF3185-positive%20copy.jpg"
+            }
+          ]
+        },
+        {
+          "id": "la-bas-dans-l-immense-chantier",
+          "title": "Là-bas dans l'immense chantier",
+          "thumbnail": "images/photographs/immense-chantier/DSCF0075%20copy.jpg",
+          "items": [
+            {
+              "title": "",
+              "image": "images/photographs/immense-chantier/DSCF0075%20copy.jpg"
+            },
+            {
+              "title": "",
+              "image": "images/photographs/immense-chantier/DSCF0010%20copy.jpg"
+            },
+            {
+              "title": "",
+              "image": "images/photographs/immense-chantier/DSCF0531%20copy.jpg"
+            },
+            {
+              "title": "",
+              "image": "images/photographs/immense-chantier/DSCF0577%20copy.jpg"
+            }
+          ]
+        },
+        {
+          "id": "la-source",
+          "title": "la Source",
+          "thumbnail": "images/photographs/la-source/DSCF134%20copie.jpg",
+          "items": [
+            {
+              "image": "images/photographs/la-source/DSCF120%20copie.jpg"
+            },
+            {
+              "image": "images/photographs/la-source/DSCF134%20copie.jpg"
+            },
+            {
+              "image": "images/photographs/la-source/DSCF0151%20copie.jpg"
+            },
+            {
+              "image": "images/photographs/la-source/DSCF0193%202%20(223dpi)%20copie.jpg"
+            },
+            {
+              "image": "images/photographs/la-source/DSCF0195%20copie.jpg"
+            },
+            {
+              "image": "images/photographs/la-source/DSCF0414%20(226dpi)%20copie.jpg"
+            },
+            {
+              "image": "images/photographs/la-source/DSCF0475%20copie.jpg"
+            },
+            {
+              "image": "images/photographs/la-source/DSCF0503%20(220dpi)%20copie.jpg"
+            },
+            {
+              "image": "images/photographs/la-source/DSCF1018%20copie.jpg"
+            },
+            {
+              "image": "images/photographs/la-source/DSCF1079%20copie.jpg"
+            },
+            {
+              "image": "images/photographs/la-source/DSCF1138%20copie.jpg"
+            }
+          ]
         }
       ]
     },
@@ -94,6 +258,18 @@ window.PORTFOLIO_DATA = {
               "title": "Les Hommes Creux",
               "detail": "2024",
               "vimeo": "https://player.vimeo.com/video/897307243"
+            }
+          ]
+        },
+        {
+          "id": "dieu-vit-a-beaumont-texas",
+          "title": "Dieu vit à Beaumont, Texas",
+          "thumbnail": "images/videos/Dieu%20vit%20%C3%A0%20Beaumont%2C%20Texas%20(4m27s)%20-%20still1.png",
+          "items": [
+            {
+              "title": "Dieu vit à Beaumont, Texas",
+              "detail": "2023, Sélectionné au festival Henri Langlois",
+              "vimeo": "https://player.vimeo.com/video/814347614"
             }
           ]
         }
@@ -114,45 +290,79 @@ window.PORTFOLIO_DATA = {
               "image": "images/exhibitions/correspondance/DSCF0480%20copy.jpg"
             },
             {
+              "image": "images/exhibitions/correspondance/DSCF0520%20copy.jpg"
+            },
+            {
+              "image": "images/exhibitions/correspondance/DSCF0521%20copy.jpg"
+            },
+            {
               "title": "",
+              "image": "images/exhibitions/correspondance/DSCF0523%20copy.jpg"
+            },
+            {
               "image": "images/exhibitions/correspondance/DSCF0536%20copy.jpg"
             },
             {
               "title": "",
-              "image": "images/exhibitions/correspondance/_DSC0001.jpg"
+              "image": "images/exhibitions/correspondance/DSCF0525%20copy.jpg"
             },
             {
-              "title": "",
-              "image": "images/exhibitions/correspondance/DSCF0520%20copy.jpg"
+              "image": "images/exhibitions/correspondance/_DSC9942-2.jpg"
             },
             {
-              "title": "",
-              "image": "images/exhibitions/correspondance/_DSC0189.jpg"
-            },
-            {
-              "title": "",
-              "image": "images/exhibitions/correspondance/_DSC0185.jpg"
-            },
-            {
-              "title": "",
               "image": "images/exhibitions/correspondance/_DSC9991-2.jpg"
             },
             {
-              "title": "",
-              "image": "images/exhibitions/correspondance/DSCF0525%20copy.jpg"
+              "image": "images/exhibitions/correspondance/_DSC0001.jpg"
+            },
+            {
+              "image": "images/exhibitions/correspondance/_DSC0185.jpg"
+            },
+            {
+              "image": "images/exhibitions/correspondance/_DSC0189.jpg"
+            },
+            {
+              "image": "images/exhibitions/correspondance/_DSC9923.jpg"
+            },
+            {
+              "image": "images/exhibitions/correspondance/_DSC9902-2.jpg"
             }
-          ]
+          ],
+          "detail": "Galerie Cornetto, Namur, Belgique"
         },
         {
           "id": "la-fausse-vie",
           "title": "La Fausse Vie",
-          "thumbnail": "images/exhibitions/la fausse vie/DSCF0099%20copy.jpg",
+          "thumbnail": "images/exhibitions/la-fausse-vie/DSCF0099%20copy.jpg",
           "items": [
             {
-              "title": "La Fausse Vie",
-              "detail": "exposition collective, galerie Immanence, Paris, mai 2026"
+              "title": "",
+              "image": "images/exhibitions/la-fausse-vie/DSCF0099%20copy.jpg"
+            },
+            {
+              "title": "",
+              "image": "images/exhibitions/la-fausse-vie/DSCF0119%20copy.jpg"
+            },
+            {
+              "image": "images/exhibitions/la-fausse-vie/DSCF0104%20copy.jpg"
+            },
+            {
+              "title": "Grand Magasin I",
+              "detail": "impression jet d’encre, plexiglas, pvc, LED, batterie 10,6x10x8,1 cm",
+              "image": "images/exhibitions/la-fausse-vie/DSCF0060%20copy.jpg"
+            },
+            {
+              "title": "Grand Magasin II",
+              "detail": "impression jet d’encre, plexiglas, pvc, LED, batterie 10,6x10x8,1 cm",
+              "image": "images/exhibitions/la-fausse-vie/DSCF0092%20copy.jpg"
+            },
+            {
+              "title": "Grand Magasin III",
+              "detail": "impression jet d’encre, plexiglas, pvc, LED, batterie 10,6x10x8,1 cm",
+              "image": "images/exhibitions/la-fausse-vie/DSCF0086%20copy.jpg"
             }
-          ]
+          ],
+          "detail": "Galerie Immanence, Paris, France"
         }
       ]
     }

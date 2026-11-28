@@ -231,7 +231,7 @@
       gallery.projects.forEach((project, index) => {
         const card = element("a", "project-card");
         card.href = `#${projectPageId(gallery, project)}`;
-        if (!project.title) card.setAttribute("aria-label", `Project ${index + 1}`);
+        if (!project.title && !project.detail) card.setAttribute("aria-label", `Project ${index + 1}`);
         const thumbnailPath = project.thumbnail ||
           project.items.find((item) => item.image)?.image ||
           project.items.find((item) => item.poster)?.poster ||
@@ -250,7 +250,10 @@
           card.appendChild(element("span", "project-thumbnail-placeholder", "Ajouter une image"));
         }
 
-        appendText(card, "span", "project-card-title", project.title);
+        const caption = element("span", "image-caption project-card-caption");
+        appendText(caption, "span", "project-card-title caption-title", project.title);
+        appendText(caption, "span", "project-card-detail caption-detail", project.detail);
+        if (project.title || project.detail) card.appendChild(caption);
         grid.appendChild(card);
       });
       page.appendChild(grid);

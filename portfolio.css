@@ -264,8 +264,12 @@ main {
   font-size: 11px;
 }
 
-.project-card-title {
+.project-card-caption {
   margin-top: 10px;
+}
+
+.project-card-title {
+  margin-top: 0;
   font-size: var(--caption-size);
   font-style: italic;
   line-height: 1.5;
