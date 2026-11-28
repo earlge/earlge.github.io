@@ -147,6 +147,10 @@ window.PORTFOLIO_DATA = {
               "image": "images/photographs/paris-orleans/_DSF3167-positive%20copy.jpg"
             },
             {
+              "title": "",
+              "image": "images/photographs/paris-orleans/_DSF3184-positive%20copy.jpg"
+            },
+            {
               "image": "images/photographs/paris-orleans/_DSF3168-positive%20copy.jpg"
             },
             {
@@ -172,9 +176,6 @@ window.PORTFOLIO_DATA = {
             },
             {
               "image": "images/photographs/paris-orleans/_DSF3178-positive%20copy.jpg"
-            },
-            {
-              "image": "images/photographs/paris-orleans/_DSF3184-positive%20copy.jpg"
             },
             {
               "image": "images/photographs/paris-orleans/_DSF3185-positive%20copy.jpg"
