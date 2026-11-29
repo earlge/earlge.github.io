@@ -12,12 +12,12 @@ window.PORTFOLIO_DATA = {
       "label": "Peintures"
     },
     {
-      "id": "photographies",
-      "label": "Photographies"
-    },
-    {
       "id": "videos",
       "label": "Vidéos"
+    },
+    {
+      "id": "photographies",
+      "label": "Photographies"
     },
     {
       "id": "expositions",
@@ -185,7 +185,8 @@ window.PORTFOLIO_DATA = {
             {
               "image": "images/photographs/paris-orleans/_DSF3185-positive%20copy.jpg"
             }
-          ]
+          ],
+          "detail": "2025"
         },
         {
           "id": "la-bas-dans-l-immense-chantier",
@@ -208,7 +209,8 @@ window.PORTFOLIO_DATA = {
               "title": "",
               "image": "images/photographs/immense-chantier/DSCF0577%20copy.jpg"
             }
-          ]
+          ],
+          "detail": "2024"
         },
         {
           "id": "la-source",
@@ -248,7 +250,8 @@ window.PORTFOLIO_DATA = {
             {
               "image": "images/photographs/la-source/DSCF1138%20copie.jpg"
             }
-          ]
+          ],
+          "detail": "2024"
         }
       ]
     },
@@ -256,6 +259,18 @@ window.PORTFOLIO_DATA = {
       "id": "videos",
       "title": "Vidéos",
       "projects": [
+        {
+          "id": "k9",
+          "title": "K9",
+          "thumbnail": "images/videos/vlcsnap-2026-11-29-17h27m10s609.png",
+          "items": [
+            {
+              "title": "",
+              "vimeo": "https://player.vimeo.com/video/1251042208"
+            }
+          ],
+          "detail": "2026"
+        },
         {
           "id": "les-hommes-creux",
           "title": "Les Hommes Creux",
@@ -266,7 +281,8 @@ window.PORTFOLIO_DATA = {
               "detail": "2024",
               "vimeo": "https://player.vimeo.com/video/897307243"
             }
-          ]
+          ],
+          "detail": "2024"
         },
         {
           "id": "dieu-vit-a-beaumont-texas",
@@ -278,7 +294,8 @@ window.PORTFOLIO_DATA = {
               "detail": "2023, Sélectionné au festival Henri Langlois",
               "vimeo": "https://player.vimeo.com/video/814347614"
             }
-          ]
+          ],
+          "detail": "2023, Sélectionné au festival Henri Langlois"
         }
       ]
     },
@@ -293,7 +310,7 @@ window.PORTFOLIO_DATA = {
           "items": [
             {
               "title": "",
-              "detail": "vue d'exposition à la galerie Cornetto, Namur, Belgique, juin 2026",
+              "detail": "vue d'exposition à la galerie Cornetto",
               "image": "images/exhibitions/correspondance/DSCF0480%20copy.jpg"
             },
             {
@@ -335,8 +352,8 @@ window.PORTFOLIO_DATA = {
               "image": "images/exhibitions/correspondance/_DSC9902-2.jpg"
             }
           ],
-          "detail": "Galerie Cornetto, Namur, Belgique",
-          "description": "Correspondance est une exposition mettant en dialogue les oeuvres de Georges Pecquet et Anton Dethyre. À travers une série de photographies et des peintures, l’exposition se déroule comme une constellation d’atmosphères regroupant plusieurs fragments de voyages. Ici, les artistes abordent la dualité du trajet, l’état fragile de la perception lorsque le corps est contraint mais que l’esprit vagabonde dans les décors qui défilent. Le paysage devient un champ de sensation, un espace aussi vaste qu’intime. Leurs images cristallisent l’instant précis où l’oeil prend finalement conscience de ce qu’il fixe, depuis quelques secondes ou peut-être quelques heures."
+          "detail": "Galerie Cornetto, Namur, Belgique, juin 2026",
+          "description": "Correspondance est une exposition mettant en dialogue les oeuvres de Georges Pecquet et Anton Dethyre, curaté par Tom Volont et Augustin Quisquater.\n\nÀ travers une série de photographies et des peintures, l’exposition se déroule comme une constellation d’atmosphères regroupant plusieurs fragments de voyages. Ici, les artistes abordent la dualité du trajet, l’état fragile de la perception lorsque le corps est contraint mais que l’esprit vagabonde dans les décors qui défilent. Le paysage devient un champ de sensation, un espace aussi vaste qu’intime. Leurs images cristallisent l’instant précis où l’oeil prend finalement conscience de ce qu’il fixe, depuis quelques secondes ou peut-être quelques heures."
         },
         {
           "id": "la-fausse-vie",
@@ -370,8 +387,8 @@ window.PORTFOLIO_DATA = {
               "image": "images/exhibitions/la-fausse-vie/DSCF0086%20copy.jpg"
             }
           ],
-          "detail": "Galerie Immanence, Paris, France",
-          "description": "La fausse vie est une exposition réunissant 30 jeunes artistes autour d’une réflexion plastique sur les conditions contemporaines de l’expérience du réel et sur ses formes de représentations.\n\nCurateur.ices: Abraham Emilion et Lou Ann Burgaud\nArtistes: Inès Alaoui Benhachem, Eva Almond, Naomie Attar, Jules Eva Almond, Jules Beurrieur-Loncan, Lou Ann Burgaud, Romance Castelet, Orphée Cazals, Adèle Chevara, Antoine Cleret, Éléonore Coyola, Mateo Cuche, Lison Ducas, Abraham Emilion, Fébus Fourcade, Apolline Gennerat, Valentine Gentilleau,Balthazar Gousseff,Yasemin Güney Erten, Akanksha Hurry, Paul Leblanc, Corentin Daval, Esther Lechevalier, Faustine Le Coz-Manet, Capucine Massuyeau, Solia Nivet, GeorgesPecquet, Clementine Peyricot, Donat Prekorogja, Élise\nRenard, Jean-Rémi Tombal."
+          "detail": "Galerie Immanence, Paris, France, mai 2026",
+          "description": "La fausse vie est une exposition réunissant 30 jeunes artistes autour d’une réflexion plastique sur les conditions contemporaines de l’expérience du réel et sur ses formes de représentations.\n\nCurateur.ices: Abraham Emilion et Lou Ann Burgaud\nArtistes: Inès Alaoui Benhachem, Eva Almond, Naomie Attar, Jules Eva Almond, Jules Beurrieur-Loncan, Lou Ann Burgaud, Romance Castelet, Orphée Cazals, Adèle Chevara, Antoine Cleret, Éléonore Coyola, Mateo Cuche, Lison Ducas, Abraham Emilion, Fébus Fourcade, Apolline Gennerat, Valentine Gentilleau,Balthazar Gousseff,Yasemin Güney Erten, Akanksha Hurry, Paul Leblanc, Corentin Daval, Esther Lechevalier, Faustine Le Coz-Manet, Capucine Massuyeau, Solia Nivet, GeorgesPecquet, Clementine Peyricot, Donat Prekorogja, Élise Renard, Jean-Rémi Tombal."
         }
       ]
     }

@@ -95,8 +95,9 @@ ARTWORK AND CATEGORIES
     Create a project in the selected menu, then select it to edit its optional
     title, caption, thumbnail, and works. Leave the title or caption blank to
     omit it from the project card. The caption appears below the title in the
-    same style as artwork captions. Projects are listed in the same order as
-    the editor.
+    same style as artwork captions. Use the up/down controls beside the project
+    selector to change its position in that category; this is also the order
+    shown on the website's project index.
 
   Exposition project text
     In Expositions, each project has an optional multi-line text field shown
