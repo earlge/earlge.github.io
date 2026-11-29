@@ -84,6 +84,11 @@ window.PORTFOLIO_DATA = {
           "image": "images/paintings/DSCF0032%20copie.jpg"
         },
         {
+          "title": "paysage II",
+          "detail": "huile sur bois, 21 x 15 cm",
+          "image": "images/paintings/DSCF0025%20copie.jpg"
+        },
+        {
           "title": "San Cesariu",
           "detail": "huile sur bois, carton, 27 x 12 cm",
           "image": "images/paintings/_DSF0809%20copy.jpg"
@@ -330,7 +335,8 @@ window.PORTFOLIO_DATA = {
               "image": "images/exhibitions/correspondance/_DSC9902-2.jpg"
             }
           ],
-          "detail": "Galerie Cornetto, Namur, Belgique"
+          "detail": "Galerie Cornetto, Namur, Belgique",
+          "description": "Correspondance est une exposition mettant en dialogue les oeuvres de Georges Pecquet et Anton Dethyre. À travers une série de photographies et des peintures, l’exposition se déroule comme une constellation d’atmosphères regroupant plusieurs fragments de voyages. Ici, les artistes abordent la dualité du trajet, l’état fragile de la perception lorsque le corps est contraint mais que l’esprit vagabonde dans les décors qui défilent. Le paysage devient un champ de sensation, un espace aussi vaste qu’intime. Leurs images cristallisent l’instant précis où l’oeil prend finalement conscience de ce qu’il fixe, depuis quelques secondes ou peut-être quelques heures."
         },
         {
           "id": "la-fausse-vie",
@@ -364,7 +370,8 @@ window.PORTFOLIO_DATA = {
               "image": "images/exhibitions/la-fausse-vie/DSCF0086%20copy.jpg"
             }
           ],
-          "detail": "Galerie Immanence, Paris, France"
+          "detail": "Galerie Immanence, Paris, France",
+          "description": "La fausse vie est une exposition réunissant 30 jeunes artistes autour d’une réflexion plastique sur les conditions contemporaines de l’expérience du réel et sur ses formes de représentations.\n\nCurateur.ices: Abraham Emilion et Lou Ann Burgaud\nArtistes: Inès Alaoui Benhachem, Eva Almond, Naomie Attar, Jules Eva Almond, Jules Beurrieur-Loncan, Lou Ann Burgaud, Romance Castelet, Orphée Cazals, Adèle Chevara, Antoine Cleret, Éléonore Coyola, Mateo Cuche, Lison Ducas, Abraham Emilion, Fébus Fourcade, Apolline Gennerat, Valentine Gentilleau,Balthazar Gousseff,Yasemin Güney Erten, Akanksha Hurry, Paul Leblanc, Corentin Daval, Esther Lechevalier, Faustine Le Coz-Manet, Capucine Massuyeau, Solia Nivet, GeorgesPecquet, Clementine Peyricot, Donat Prekorogja, Élise\nRenard, Jean-Rémi Tombal."
         }
       ]
     }
@@ -386,7 +393,7 @@ window.PORTFOLIO_DATA = {
       ]
     },
     {
-      "role": "Bénévole, résidence d'artiste Providenza",
+      "role": "Bénévole à résidence d'artiste Providenza",
       "details": [
         "Résidence Convergence et résidence principale — automne 2026."
       ]

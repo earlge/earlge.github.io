@@ -433,6 +433,15 @@ main {
   max-width: 520px;
 }
 
+.project-description {
+  max-width: 650px;
+  margin: 28px 8vw 6vh;
+  color: #363636;
+  font-size: 13px;
+  line-height: 1.5;
+  white-space: pre-line;
+}
+
 /* TEXT PAGES
    Shared spacing for experience, biography, and contact information. */
 .text-page {

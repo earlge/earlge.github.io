@@ -82,7 +82,7 @@
 
   const projectPageId = (gallery, project) => `${gallery.id}--${project.id}`;
 
-  const renderGalleryPage = (gallery, items, pageId, title, backLink) => {
+  const renderGalleryPage = (gallery, items, pageId, title, backLink, projectDescription = "") => {
     const page = element("section", "page-view gallery-page");
     page.id = pageId;
     page.dataset.page = "";
@@ -180,7 +180,6 @@
     } else if (items.length > 1) {
       track.classList.add("has-multiple-slides");
     }
-
     const updateControls = () => updateGalleryControls(track);
 
     controls.querySelectorAll("[data-scroll]").forEach((button) => {
@@ -208,6 +207,9 @@
     });
     window.addEventListener("resize", updateControls);
     page.appendChild(track);
+    if (projectDescription) {
+      page.appendChild(element("p", "project-description", projectDescription));
+    }
     pagesRoot.appendChild(page);
     requestAnimationFrame(updateControls);
   };
@@ -266,7 +268,8 @@
         project.items,
         projectPageId(gallery, project),
         project.title,
-        true
+        true,
+        gallery.id === "expositions" ? project.description : ""
       );
     });
   });
