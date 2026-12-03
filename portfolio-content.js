@@ -410,7 +410,7 @@ window.PORTFOLIO_DATA = {
       ]
     },
     {
-      "role": "Bénévole à résidence d'artiste Providenza",
+      "role": "Bénévole à la résidence d'artiste Providenza",
       "details": [
         "Résidence Convergence et résidence principale — automne 2026."
       ]
