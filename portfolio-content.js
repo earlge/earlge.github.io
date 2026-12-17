@@ -304,6 +304,19 @@ window.PORTFOLIO_DATA = {
       "title": "Expositions",
       "projects": [
         {
+          "id": "la-querelle-des-dispositifs",
+          "title": "la Querelle des Dispositifs",
+          "thumbnail": "images/exhibitions/la-querelle-des-dispositifs/querelle%20(3).jpg",
+          "items": [
+            {
+              "title": "",
+              "image": "images/exhibitions/la-querelle-des-dispositifs/querelle%20(3).jpg"
+            }
+          ],
+          "description": "la Querelle Des Dispositifs emprunte son titre à l’ouvrage de Raymond Bellour, dans lequel il cherche à définir les relations que le cinéma entretient avec l’art vidéo. Entre salle de cinéma et espace d’exposition, projection collective et expérience individuelle, cette exposition propose une conception élargie du cinéma en multipliant les supports et les dispositifs de projection. Une polyrythmie des récits, qui d’un écran à l’autre migrent et composent un territoire éphémère à habiter le temps d’une soirée.\n\nCette soirée d'exposition et de projections a été pensée et curatée par Ainoa Blanco, Oscar de Château-Thierry, Anton Dethyre, Georges Pecquet et Louis Rémy.",
+          "detail": "Le Lavoir Numérique, Paris, France, Novembre 2026"
+        },
+        {
           "id": "correspondance",
           "title": "Correspondance",
           "thumbnail": "images/exhibitions/correspondance/DSCF0480%20copy.jpg",
