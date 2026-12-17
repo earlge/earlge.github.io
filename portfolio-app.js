@@ -208,7 +208,11 @@
     window.addEventListener("resize", updateControls);
     page.appendChild(track);
     if (projectDescription) {
-      page.appendChild(element("p", "project-description", projectDescription));
+      const description = element("p", "project-description");
+      const marker = element("span", "project-description-marker", "•");
+      marker.setAttribute("aria-hidden", "true");
+      description.append(marker, element("span", "project-description-text", projectDescription));
+      page.appendChild(description);
     }
     pagesRoot.appendChild(page);
     requestAnimationFrame(updateControls);
@@ -269,7 +273,7 @@
         projectPageId(gallery, project),
         project.title,
         true,
-        gallery.id === "expositions" ? project.description : ""
+        project.description || ""
       );
     });
   });

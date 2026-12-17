@@ -99,10 +99,10 @@ ARTWORK AND CATEGORIES
     selector to change its position in that category; this is also the order
     shown on the website's project index.
 
-  Exposition project text
-    In Expositions, each project has an optional multi-line text field shown
-    below that project's works. Leave it blank to hide the text. This field
-    does not appear in Photographies or Vidéos.
+  Project text
+    Projects in Photographies, Vidéos, and Expositions can have optional
+    multi-line text shown below their works, aligned with the left edge of the
+    gallery and preceded by a bullet. Leave it blank to hide the text.
 
   Project thumbnail
     Choose or drop an image to suggest its path and preview it temporarily.

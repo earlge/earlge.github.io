@@ -434,11 +434,17 @@ main {
 }
 
 .project-description {
+  display: grid;
+  grid-template-columns: auto minmax(0, 1fr);
+  gap: 0 0.45em;
   max-width: 650px;
-  margin: 28px 8vw 6vh;
+  margin: 28px 0 6vh;
   color: #363636;
   font-size: 13px;
   line-height: 1.5;
+}
+
+.project-description-text {
   white-space: pre-line;
 }
 
