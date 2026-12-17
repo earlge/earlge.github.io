@@ -18,6 +18,21 @@
     parent.appendChild(element(tagName, className, text));
   };
 
+  const thumbnailImagePath = (path) => path.replace(/(\.(?:jpe?g|png))$/i, ".thumb$1");
+
+  const setThumbnailImageSource = (image, source) => {
+    const thumbnailPath = thumbnailImagePath(source);
+    if (thumbnailPath === source) {
+      image.src = source;
+      return;
+    }
+
+    image.addEventListener("error", () => {
+      image.src = source;
+    }, { once: true });
+    image.src = thumbnailPath;
+  };
+
   const updateGalleryControls = (track) => {
     const buttons = track.parentElement.querySelectorAll(".gallery-arrow");
     buttons[0].disabled = track.scrollLeft <= 1;
@@ -70,8 +85,9 @@
   const featuredWork = document.querySelector("[data-featured-work]");
   const featuredImage = element("img", "featured-image");
   featuredImage.src = data.featuredWork.image;
-  featuredImage.alt = `${data.featuredWork.title}, ${data.featuredWork.detail}`;
+  featuredImage.alt = [data.featuredWork.title, data.featuredWork.detail].filter(Boolean).join(", ");
   featuredImage.fetchPriority = "high";
+  featuredImage.decoding = "async";
   featuredWork.appendChild(featuredImage);
   const featuredCaption = element("figcaption", "image-caption");
   appendText(featuredCaption, "em", "caption-title", data.featuredWork.title);
@@ -82,7 +98,173 @@
 
   const projectPageId = (gallery, project) => `${gallery.id}--${project.id}`;
 
+  const createWorkCaption = (gallery, item) => {
+    const showPaintingDot = gallery.id === "peintures" && item.redDot === true;
+    const caption = element(
+      "figcaption",
+      showPaintingDot ? "image-caption painting-dot-caption" : "image-caption"
+    );
+    if (showPaintingDot) {
+      const dot = element("span", "painting-title-dot");
+      dot.setAttribute("aria-hidden", "true");
+      caption.appendChild(dot);
+    }
+    appendText(caption, "em", "caption-title", item.title);
+    appendText(caption, "span", "caption-detail", item.detail);
+    return caption;
+  };
+
+  const renderPaintingGalleryPage = (gallery, items, pageId, title) => {
+    const page = element("section", "page-view gallery-page painting-gallery-page");
+    page.id = pageId;
+    page.dataset.page = "";
+    page.setAttribute("aria-label", title || gallery.title);
+
+    const heading = element("div", "gallery-heading");
+    appendText(heading, "h2", "sr-only", title || gallery.title);
+    const controls = element("div", "gallery-controls");
+    const previous = element("button", "gallery-arrow", "←");
+    previous.type = "button";
+    previous.setAttribute("aria-label", "Œuvre précédente — Peintures");
+    const next = element("button", "gallery-arrow", "→");
+    next.type = "button";
+    next.setAttribute("aria-label", "Œuvre suivante — Peintures");
+    controls.append(previous, next);
+    heading.appendChild(controls);
+    page.appendChild(heading);
+
+    const viewer = element("div", "painting-viewer");
+    viewer.tabIndex = 0;
+    viewer.setAttribute("role", "group");
+    viewer.setAttribute("aria-label", "Œuvre sélectionnée — Peintures");
+    viewer.setAttribute("aria-live", "polite");
+    page.appendChild(viewer);
+
+    const thumbnails = element("div", "painting-thumbnails");
+    thumbnails.tabIndex = 0;
+    thumbnails.setAttribute("role", "group");
+    thumbnails.setAttribute("aria-label", "Choisir une peinture");
+    const thumbnailButtons = items.map((item, index) => {
+      const button = element("button", "painting-thumbnail");
+      button.type = "button";
+      button.setAttribute(
+        "aria-label",
+        `${item.title || `Œuvre ${index + 1}`}${item.redDot === true ? " — Vendue" : ""}`
+      );
+      button.setAttribute("aria-pressed", "false");
+
+      if (item.image || item.poster) {
+        const image = element("img", "painting-thumbnail-image");
+        image.alt = "";
+        image.loading = "lazy";
+        image.decoding = "async";
+        setThumbnailImageSource(image, item.image || item.poster);
+        button.appendChild(image);
+      } else {
+        button.appendChild(element("span", "painting-thumbnail-placeholder", "Œuvre"));
+      }
+
+      if (item.redDot === true) {
+        const soldMarker = element("span", "painting-thumbnail-sold-marker");
+        soldMarker.setAttribute("aria-hidden", "true");
+        button.appendChild(soldMarker);
+      }
+      button.addEventListener("click", () => selectWork(index));
+      thumbnails.appendChild(button);
+      return button;
+    });
+    page.appendChild(thumbnails);
+
+    let selectedIndex = -1;
+    const selectWork = (index, scrollThumbnail = false) => {
+      if (index < 0 || index >= items.length) return;
+      selectedIndex = index;
+      const item = items[index];
+      viewer.replaceChildren();
+
+      const figure = element("figure", "painting-current");
+      if (item.vimeo) {
+        const embedUrl = window.PORTFOLIO_MEDIA.getVimeoEmbedUrl(item.vimeo);
+        if (embedUrl) {
+          const iframe = element("iframe", "gallery-vimeo-embed painting-current-video");
+          iframe.src = embedUrl;
+          iframe.title = item.title || "Vimeo video player";
+          iframe.allow = "autoplay; fullscreen; picture-in-picture; clipboard-write; encrypted-media; web-share";
+          iframe.allowFullscreen = true;
+          iframe.referrerPolicy = "strict-origin-when-cross-origin";
+          figure.appendChild(iframe);
+        } else {
+          figure.appendChild(element("p", "media-error", "This Vimeo video link is invalid."));
+        }
+      } else if (item.video) {
+        const video = element("video", "gallery-video painting-current-video");
+        video.controls = true;
+        video.preload = "none";
+        video.playsInline = true;
+        video.setAttribute("aria-label", item.title || "Œuvre vidéo");
+        if (item.poster) video.poster = item.poster;
+        const source = element("source");
+        source.src = item.video;
+        const extension = item.video.split(".").pop().toLowerCase();
+        if (extension === "mp4") source.type = "video/mp4";
+        if (extension === "webm") source.type = "video/webm";
+        video.appendChild(source);
+        figure.appendChild(video);
+      } else if (item.image) {
+        const image = element("img", "painting-main-image");
+        image.src = item.image;
+        image.alt = item.title || "";
+        image.fetchPriority = "high";
+        image.decoding = "async";
+        figure.appendChild(image);
+      } else {
+        figure.appendChild(element("p", "painting-thumbnail-placeholder", "Aucune image"));
+      }
+      figure.appendChild(createWorkCaption(gallery, item));
+      viewer.appendChild(figure);
+
+      thumbnailButtons.forEach((button, buttonIndex) => {
+        const isSelected = buttonIndex === selectedIndex;
+        button.classList.toggle("is-selected", isSelected);
+        button.setAttribute("aria-pressed", String(isSelected));
+      });
+      previous.disabled = selectedIndex === 0;
+      next.disabled = selectedIndex === items.length - 1;
+      if (scrollThumbnail) {
+        thumbnailButtons[selectedIndex].scrollIntoView({
+          block: "nearest",
+          inline: "nearest",
+          behavior: "smooth"
+        });
+      }
+    };
+
+    previous.addEventListener("click", () => selectWork(selectedIndex - 1, true));
+    next.addEventListener("click", () => selectWork(selectedIndex + 1, true));
+    page.addEventListener("keydown", (event) => {
+      if (event.key !== "ArrowLeft" && event.key !== "ArrowRight") return;
+      if (event.target instanceof HTMLVideoElement || event.target.closest(".gallery-controls")) return;
+      event.preventDefault();
+      const direction = event.key === "ArrowRight" ? 1 : -1;
+      selectWork(selectedIndex + direction, true);
+    });
+
+    if (items.length === 0) {
+      viewer.appendChild(element("p", "gallery-empty-message", "Aucune œuvre pour le moment."));
+      previous.disabled = true;
+      next.disabled = true;
+    } else {
+      selectWork(0);
+    }
+    pagesRoot.appendChild(page);
+  };
+
   const renderGalleryPage = (gallery, items, pageId, title, backLink, projectDescription = "") => {
+    if (gallery.id === "peintures") {
+      renderPaintingGalleryPage(gallery, items, pageId, title);
+      return;
+    }
+
     const page = element("section", "page-view gallery-page");
     page.id = pageId;
     page.dataset.page = "";
@@ -138,7 +320,7 @@
       } else if (item.video) {
         const video = element("video", "gallery-video");
         video.controls = true;
-        video.preload = "metadata";
+        video.preload = "none";
         video.playsInline = true;
         video.setAttribute("aria-label", item.title || "Œuvre vidéo");
         if (item.poster) video.poster = item.poster;
@@ -155,22 +337,11 @@
         image.src = item.image;
         image.alt = item.title || "";
         image.loading = "lazy";
+        image.decoding = "async";
         figure.appendChild(image);
       }
 
-      const showPaintingDot = gallery.id === "peintures" && item.redDot === true;
-      const caption = element(
-        "figcaption",
-        showPaintingDot ? "image-caption painting-dot-caption" : "image-caption"
-      );
-      if (showPaintingDot) {
-        const dot = element("span", "painting-title-dot");
-        dot.setAttribute("aria-hidden", "true");
-        caption.appendChild(dot);
-      }
-      appendText(caption, "em", "caption-title", item.title);
-      appendText(caption, "span", "caption-detail", item.detail);
-      figure.appendChild(caption);
+      figure.appendChild(createWorkCaption(gallery, item));
       track.appendChild(figure);
     });
 
@@ -245,9 +416,10 @@
 
         if (thumbnailPath) {
           const thumbnail = element("img", "project-thumbnail");
-          thumbnail.src = thumbnailPath;
           thumbnail.alt = project.title || "";
           thumbnail.loading = "lazy";
+          thumbnail.decoding = "async";
+          setThumbnailImageSource(thumbnail, thumbnailPath);
           thumbnail.addEventListener("error", () => {
             thumbnail.replaceWith(element("span", "project-thumbnail-placeholder", "Image non disponible"));
           }, { once: true });

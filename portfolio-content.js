@@ -309,7 +309,8 @@ window.PORTFOLIO_DATA = {
           "thumbnail": "images/exhibitions/la-querelle-des-dispositifs/querelle%20(3).jpg",
           "items": [
             {
-              "title": "",
+              "title": "K9, 13'51\", Georges Pecquet, 2026",
+              "detail": "vue de la salle de projection du Lavoir Numérique",
               "image": "images/exhibitions/la-querelle-des-dispositifs/querelle%20(3).jpg"
             }
           ],

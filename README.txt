@@ -91,6 +91,13 @@ ARTWORK AND CATEGORIES
     project's horizontal gallery; use the category link above the gallery to
     return to the project index.
 
+  Peintures gallery
+    The Peintures page shows one large selected painting at a time. Use the
+    arrows or keyboard left/right keys to move through the works, or choose a
+    image-only thumbnail in the horizontal strip at the bottom. Sold works
+    have a red dot on their thumbnail. The selected painting's title, details,
+    and Sold marker appear with the large image.
+
   Add project
     Create a project in the selected menu, then select it to edit its optional
     title, caption, thumbnail, and works. Leave the title or caption blank to
@@ -266,6 +273,38 @@ optimized images around 1600 pixels on the longest edge are usually enough.
 The website scales images to fit the page, so changing the source image's
 pixel dimensions is not necessary to change its display size.
 
+OPTIMIZING IMAGES
+-----------------
+
+After adding or changing image works, run optimize-portfolio-media.ps1 from
+the SITE folder. For the one-click option, double-click
+`Optimize portfolio images.exe` in SITE. Keep the `.exe` beside
+`optimize-portfolio-media.ps1`; after copying media into SITE and replacing
+`portfolio-content.js` with the updated file from the editor, double-click the
+launcher. It runs the same script and keeps the window open so you can see any
+errors or results. The launcher uses a process-only execution-policy bypass
+and does not change Windows settings.
+
+You can also run the script manually from the SITE folder in PowerShell:
+
+  powershell.exe -NoProfile -ExecutionPolicy Bypass -File .\optimize-portfolio-media.ps1
+
+The script resizes referenced images larger than 2400 pixels on the longest
+edge, creates 640-pixel thumbnail copies for the painting strip and project
+cards, and preserves embedded color profiles. Full-resolution originals that
+are resized are saved beside SITE in the "Portfolio media originals" folder.
+The current archive also contains unused images with their original folder
+paths; restore them to SITE if you want to add them to the portfolio. Do not
+copy the archive into the published website. The website continues to work if
+a thumbnail copy is missing; it falls back to the full image.
+
+The script works with JPG, JPEG, and PNG images on Windows. The editor still
+references the regular image filenames; run the script after saving updated
+content so new images also receive optimized copies.
+
+The `.exe`, `.cs`, and `.ps1` files are local maintenance tools; they are not
+needed for the published website.
+
 
 WHAT THE EDITOR DOES NOT CHANGE
 -------------------------------
@@ -303,6 +342,17 @@ portfolio-content.js
 portfolio-app.js
   Builds the website from portfolio-content.js. Leave this alone unless you
   want to change how the website works.
+
+optimize-portfolio-media.ps1
+  Creates screen-sized images and small thumbnail copies, while saving any
+  resized full-resolution originals outside SITE.
+
+Optimize portfolio images.exe
+  One-click launcher for optimize-portfolio-media.ps1. Keep it beside the
+  PowerShell script in SITE.
+
+optimize-portfolio-media-launcher.cs
+  Source code for the one-click Windows launcher.
 
 portfolio.css
   The website's fonts, colors, layout, image sizes, and responsive styling.
