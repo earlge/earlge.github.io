@@ -722,6 +722,10 @@ main {
     max-height: calc(100vh - 290px);
   }
 
+  .painting-dot-caption {
+    margin-left: 22px;
+  }
+
   .painting-current-video {
     width: 88vw;
     max-height: calc(100vh - 290px);
@@ -751,6 +755,11 @@ main {
   .project-grid {
     grid-template-columns: repeat(auto-fill, minmax(min(168px, 100%), 1fr));
     gap: 28px 16px;
+  }
+
+  .project-description {
+    margin-right: var(--page-gutter);
+    margin-left: var(--page-gutter);
   }
 
   /* Keep text-only gallery cards a comfortable height on phones. */
