@@ -95,6 +95,8 @@
   featuredWork.appendChild(featuredCaption);
 
   const pagesRoot = document.querySelector("[data-pages]");
+  const currentYear = document.querySelector("[data-current-year]");
+  if (currentYear) currentYear.textContent = String(new Date().getFullYear());
 
   const projectPageId = (gallery, project) => `${gallery.id}--${project.id}`;
 

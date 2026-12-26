@@ -432,7 +432,7 @@ window.PORTFOLIO_DATA = {
   ],
   "biography": "",
   "contact": {
-    "email": "georgespecquet@gmail.com",
+    "email": "georgespecquet@pm.me",
     "phone": "+33 6 99 50 23 49",
     "text": ""
   }
